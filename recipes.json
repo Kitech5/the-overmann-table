@@ -771,5 +771,84 @@
       "Return to low heat if needed. Stir in the heavy whipping cream and shredded Parmesan until the cheese melts and the soup is creamy.",
       "Taste and adjust the salt, pepper, and sugar as desired. Serve warm."
     ]
+  },
+  {
+    "id": "crack-corn-dip",
+    "title": "Crack Corn Dip",
+    "category": "Appetizers",
+    "time": 130,
+    "servings": 12,
+    "description": "A creamy, cheesy chilled corn dip with ranch seasoning, crispy bacon, green chilies, and green onions. Prep takes about 10 minutes, plus at least 2 hours to chill. Makes approximately 10–12 servings; serve with tortilla chips or Fritos Scoops. For extra flavor, substitute one can of sweet corn with fire-roasted corn.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=1200&auto=format&fit=crop&q=85",
+    "ingredients": [
+      {
+        "amount": 3,
+        "unit": "15-oz cans",
+        "name": "sweet corn, drained well"
+      },
+      {
+        "amount": 16,
+        "unit": "oz",
+        "name": "sour cream"
+      },
+      {
+        "amount": 1,
+        "unit": "cup",
+        "name": "mayonnaise"
+      },
+      {
+        "amount": 2,
+        "unit": "cups",
+        "name": "shredded sharp cheddar cheese"
+      },
+      {
+        "amount": 1,
+        "unit": "1-oz packet",
+        "name": "ranch seasoning"
+      },
+      {
+        "amount": 8,
+        "unit": "slices",
+        "name": "bacon, cooked and crumbled"
+      },
+      {
+        "amount": 1,
+        "unit": "4-oz can",
+        "name": "diced green chilies, drained"
+      },
+      {
+        "amount": 4,
+        "unit": "",
+        "name": "green onions, sliced"
+      },
+      {
+        "amount": 1,
+        "unit": "",
+        "name": "jalapeño, finely diced (optional)"
+      },
+      {
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "amount": 1,
+        "unit": "to taste",
+        "name": "black pepper"
+      },
+      {
+        "amount": 1,
+        "unit": "for serving",
+        "name": "tortilla chips or Fritos Scoops"
+      }
+    ],
+    "steps": [
+      "Cook the bacon until crisp, then crumble it.",
+      "Drain the corn and diced green chilies thoroughly so the dip doesn't become watery.",
+      "In a large mixing bowl, combine the sour cream, mayonnaise, ranch seasoning, garlic powder, and black pepper.",
+      "Stir in the corn, shredded cheddar, crumbled bacon, green chilies, sliced green onions, and optional diced jalapeño.",
+      "Cover and refrigerate for at least 2 hours.",
+      "Stir before serving. If desired, garnish with extra bacon, cheddar, and green onion. Serve chilled with tortilla chips or Fritos Scoops."
+    ]
   }
 ]
